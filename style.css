@@ -1,0 +1,65 @@
+body {
+  background-color: #111;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 50px;
+}
+.setup {
+  max-width: 320px;
+  margin: auto;
+  background: #1c1c1c;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+label {
+  display: block;
+  margin: 15px 0;
+  font-size: 16px;
+}
+
+input, select {
+  width: 100%;
+  margin-top: 5px;
+  padding: 8px;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  background: #ff4757;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff6b81;
+}
+
+.hidden {
+  display: none;
+}
+
+.game {
+  max-width: 320px;
+  margin: auto;
+  background: #1c1c1c;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.card {
+  margin: 30px 0;
+  padding: 40px 20px;
+  font-size: 24px;
+  background: #000;
+  border-radius: 10px;
+  cursor: pointer;
+  user-select: none;
+}
+

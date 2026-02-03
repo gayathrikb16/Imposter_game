@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Imposter Game</title>
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🎭 Imposter Game</h1>
+
+  <div class="setup">
+
+    <label>
+      Number of Players:
+      <input type="number" id="players" min="3" max="20" value="5">
+    </label>
+
+    <label>
+      Number of Imposters:
+      <input type="number" id="imposters" min="1" value="1">
+    </label>
+
+    <label>
+      <input type="checkbox" id="imposterWord" checked>
+      Imposter gets a word
+    </label>
+
+    <button id="startGame">Start Game</button>
+
+  </div>
+  <div class="game hidden">
+
+   <h2 id="playerLabel">Player 1</h2>
+
+   <div id="card" class="card">
+     Tap to Reveal
+   </div>
+
+   <button id="nextBtn">Reveal</button>
+
+  </div>
+
+<script src="data/words.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
